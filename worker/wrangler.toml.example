@@ -1,0 +1,19 @@
+name = "yamails-email-to-webhook"
+main = "email-to-webhook.mjs"
+compatibility_date = "2026-05-30"
+
+# Configure secrets with:
+# wrangler secret put WEBHOOK_URL
+# wrangler secret put WEBHOOK_SECRET
+#
+# Optional variables:
+# wrangler secret put FORWARD_TO_ON_FAILURE
+# wrangler secret put FORWARD_TO_ON_SUCCESS
+
+[vars]
+# 10 MiB raw MIME limit. Cloudflare Email Routing itself currently allows up to 25 MiB.
+MAX_RAW_BYTES = "10485760"
+
+# If set to "1", webhook non-2xx responses become SMTP rejects unless
+# FORWARD_TO_ON_FAILURE is configured.
+REJECT_ON_WEBHOOK_FAILURE = "0"

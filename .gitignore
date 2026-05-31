@@ -1,0 +1,22 @@
+# Local secrets
+.env
+.env.*
+
+# Runtime output
+logs/
+tmp/
+*.log
+
+# Dependencies and caches
+app/php/vendor/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+.wrangler/
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
+*.swp

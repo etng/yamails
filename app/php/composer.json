@@ -1,0 +1,9 @@
+{
+    "name": "yamails/yamails",
+    "description": "PHP inbound email webhook receiver and dashboard dependencies.",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "ezyang/htmlpurifier": "^4.18"
+    }
+}
